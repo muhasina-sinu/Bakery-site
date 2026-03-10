@@ -90,15 +90,18 @@ export default function ContactPage() {
             <div>
               <SectionHeading title="Find Us" />
 
-              {/* Google Maps Placeholder */}
-              <div className="rounded-2xl overflow-hidden shadow-md mb-8 h-64 bg-cream-dark flex items-center justify-center">
-                <div className="text-center text-warm-gray">
-                  <span className="text-4xl block mb-2">🗺️</span>
-                  <p className="font-medium">Google Maps</p>
-                  <p className="text-sm">
-                    123 Baker Street, Sweetville, CA 90210
-                  </p>
-                </div>
+              {/* Google Maps Embed */}
+              <div className="rounded-2xl overflow-hidden shadow-md mb-8 h-64 mt-7">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215285900579!2d-73.98784368459418!3d40.75780194268483!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1678886400000!5m2!1sen!2sus"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Sweet Crumbs Bakery Location"
+                />
               </div>
 
               {/* Opening Hours */}
